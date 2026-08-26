@@ -160,6 +160,36 @@
   max-width: 70ch;
 }
 
+.next__contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-2);
+}
+
+.next__contact-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(247, 248, 255, 0.75);
+}
+
+.next__contact-link {
+  font-size: 14px;
+  font-weight: 700;
+  color: #8fd0f5;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(143, 208, 245, 0.4);
+  padding-bottom: 1px;
+  transition: color var(--hover-duration) ease, border-color var(--hover-duration) ease;
+}
+
+.next__contact-link:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
 @media (max-width: 1000px) {
   .next__pilot-grid {
     grid-template-columns: 1fr 1fr;

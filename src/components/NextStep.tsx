@@ -63,6 +63,21 @@ export function NextStep() {
         <div className="next__cta">
           <p className="next__cta-btn">{site.nextStep.cta}</p>
           <p className="next__cta-note">{site.nextStep.note}</p>
+          <div className="next__contact">
+            <span className="next__contact-label">{site.nextStep.contact.label}</span>
+            <a
+              className="next__contact-link"
+              href={`mailto:${site.nextStep.contact.email}`}
+            >
+              {site.nextStep.contact.email}
+            </a>
+            <a
+              className="next__contact-link"
+              href={`tel:${site.nextStep.contact.phoneRaw}`}
+            >
+              {site.nextStep.contact.phone}
+            </a>
+          </div>
         </div>
       </div>
     </SectionShell>

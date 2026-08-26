@@ -17,7 +17,13 @@ export const site = {
     headline: 'Từ mô tả sản phẩm đến một ca học cụ thể',
     sub: 'Chúng tôi sẵn sàng cùng Nhà trường chọn một môn học, xác định mục tiêu sinh viên cần luyện và đồng xây dựng một ca mẫu để dùng thử.',
     cta: 'Đề xuất bước trao đổi tiếp theo: chọn một môn học, cùng xây dựng một ca mẫu',
-    note: 'Bước tiếp theo nên bắt đầu từ một câu hỏi cụ thể: sinh viên cần được luyện loại tư duy nào, trong môn học và bối cảnh nào? Vui lòng liên hệ qua đầu mối SAVA để sắp xếp buổi trao đổi với Nhà trường.',
+    note: 'Bước tiếp theo nên bắt đầu từ một câu hỏi cụ thể: sinh viên cần được luyện loại tư duy nào, trong môn học và bối cảnh nào?',
+    contact: {
+      label: 'Liên hệ trao đổi với SAVA',
+      email: 'thuta@savameta.com',
+      phone: '0764 384 010',
+      phoneRaw: '0764384010',
+    },
   },
   footerMicrocopy:
     'SAVA Clinical Reasoning Studio — mô tả sản phẩm để trao đổi triển khai cùng Nhà trường.',
