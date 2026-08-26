@@ -8,7 +8,7 @@ export function Footer() {
         <div className="footer__brand">
           <img
             className="footer__logo"
-            src="/Mo-ta-sp-DHY/sava-logo-white.png"
+            src="/Mo-ta-sp-DHY-2/sava-logo-white.png"
             alt="SAVA"
             width={132}
             height={33}

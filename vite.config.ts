@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 // Project-page repository on GitHub Pages => base must be the repo name path.
 // Local dev server still works (base is only applied to built asset URLs).
 export default defineConfig({
-  base: '/Mo-ta-sp-DHY/',
+  base: '/Mo-ta-sp-DHY-2/',
   plugins: [react()],
   build: {
     outDir: 'dist',

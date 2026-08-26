@@ -20,7 +20,7 @@ export function Hero() {
         <div className="hero__text">
           <img
             className="hero__logo"
-            src="/Mo-ta-sp-DHY/sava-logo-white.png"
+            src="/Mo-ta-sp-DHY-2/sava-logo-white.png"
             alt="SAVA"
             width={150}
             height={38}

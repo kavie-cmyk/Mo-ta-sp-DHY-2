@@ -1,9 +1,18 @@
 import { SectionShell } from './primitives/SectionShell'
 import { SectionHeading } from './primitives/SectionHeading'
-import { lmsScenarioA, standaloneFeatures, hmuValidate } from '../content/copy'
+import { lmsScenarioA, standaloneFeatures, hmuValidate, hmuAlignment } from '../content/copy'
 import { AccessibleAccordion } from './primitives/AccessibleAccordion'
 import { accordions } from '../content/copy'
-import { ArrowDown, ArrowRight, Building2, RefreshCw, Server } from 'lucide-react'
+import {
+  ArrowDown,
+  ArrowRight,
+  Building2,
+  RefreshCw,
+  Server,
+  Target,
+  Sparkles,
+  ExternalLink,
+} from 'lucide-react'
 import './HMU.css'
 
 /**
@@ -64,6 +73,83 @@ export function HMU() {
             Không thay thế LMS toàn trường — chỉ cung cấp môi trường học chuyên biệt cho hoạt động
             này.
           </p>
+        </div>
+      </div>
+
+      {/* Strategic alignment block (P5) */}
+      <div className="hmu__strategy">
+        <div className="hmu__strategy-head">
+          <Target size={18} aria-hidden="true" />
+          <h3 className="hmu__strategy-title">Tương thích với định hướng đào tạo của Nhà trường</h3>
+        </div>
+        <p className="hmu__strategy-desc">
+          Dựa trên thông tin công khai, định hướng đào tạo của Đại học Y Hà Nội và vị trí bổ sung của
+          Studio khớp nhau ở bốn điểm:
+        </p>
+
+        <div className="hmu__strategy-grid">
+          <div className="hmu__strategy-col hmu__strategy-col--hmu">
+            <div className="hmu__strategy-col-head">
+              <Building2 size={16} aria-hidden="true" />
+              <span>Định hướng của Nhà trường</span>
+            </div>
+            <ul className="hmu__strategy-list">
+              {hmuAlignment.map((pair) => (
+                <li key={pair.hmu} className="hmu__strategy-item">
+                  <strong>{pair.hmu}</strong>
+                  <span>{pair.hmuDetail}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="hmu__strategy-connector" aria-hidden="true">
+            <Sparkles size={16} />
+          </div>
+          <div className="hmu__strategy-col hmu__strategy-col--sava">
+            <div className="hmu__strategy-col-head">
+              <Sparkles size={16} aria-hidden="true" />
+              <span>Đóng góp của Studio</span>
+            </div>
+            <ul className="hmu__strategy-list">
+              {hmuAlignment.map((pair) => (
+                <li key={pair.hmu} className="hmu__strategy-item">
+                  <strong>{pair.sava}</strong>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="hmu__strategy-foot">
+          <p>
+            <strong>Nguồn tham khảo (thông tin công khai):</strong> bài đăng của Đại học Y Hà Nội về
+            “Hội nghị tổng kết năm học 2025–2026 và triển khai công tác đào tạo đại học năm học
+            2026–2027” (hmu.edu.vn) và khóa học trên LMS của Nhà trường, ví dụ “Module S3.12.4: Da
+            liễu” (lms.hmu.edu.vn, khóa 7484).
+          </p>
+          <p className="hmu__strategy-boundary">
+            Sự tương thích ở đây là tương thích về định hướng dựa trên nguồn công khai — không phải
+            yêu cầu sản phẩm đã được Nhà trường xác nhận. Nội dung và cách triển khai vẫn cần được
+            trao đổi trực tiếp.
+          </p>
+          <div className="hmu__strategy-links">
+            <a
+              href="https://hmu.edu.vn/vn/tID4_hoi-nghi-tong-ket-nam-hoc-20252026-va-trien-khai-cong-tac-dao-tao-dai-hoc-nam-hoc-20262027.html"
+              target="_blank"
+              rel="noreferrer"
+            >
+              hmu.edu.vn — Hội nghị tổng kết & triển khai đào tạo
+              <ExternalLink size={12} aria-hidden="true" />
+            </a>
+            <a
+              href="https://lms.hmu.edu.vn/course/info.php?id=7484"
+              target="_blank"
+              rel="noreferrer"
+            >
+              lms.hmu.edu.vn — Module S3.12.4: Da liễu
+              <ExternalLink size={12} aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </div>
 

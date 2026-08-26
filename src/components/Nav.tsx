@@ -52,7 +52,7 @@ export function Nav() {
         <a href="#s01" className="nav__brand" aria-label="SAVA Clinical Reasoning Studio — về đầu trang">
           <img
             className="nav__brand-logo"
-            src="/Mo-ta-sp-DHY/sava-logo-white.png"
+            src="/Mo-ta-sp-DHY-2/sava-logo-white.png"
             alt="SAVA"
             width={118}
             height={30}

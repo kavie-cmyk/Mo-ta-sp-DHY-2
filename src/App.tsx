@@ -1,6 +1,7 @@
 import { Nav } from './components/Nav'
 import { Hero } from './components/Hero'
 import { Problem } from './components/Problem'
+import { EvidenceStrip } from './components/EvidenceStrip'
 import { Platform } from './components/Platform'
 import { StudentJourney } from './components/StudentJourney'
 import { Lecturer } from './components/Lecturer'
@@ -16,6 +17,7 @@ export default function App() {
       <main id="main">
         <Hero />
         <Problem />
+        <EvidenceStrip />
         <Platform />
         <StudentJourney />
         <Lecturer />

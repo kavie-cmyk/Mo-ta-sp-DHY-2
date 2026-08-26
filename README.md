@@ -31,10 +31,10 @@ npm run dev        # dev server (http://localhost:5173)
 
 ```bash
 npm run build      # typecheck + vite build → ./dist
-npm run preview    # xem bản build tại http://localhost:4173/Mo-ta-sp-DHY/
+npm run preview    # xem bản build tại http://localhost:4173/Mo-ta-sp-DHY-2/
 ```
 
-Lưu ý: `base` của Vite được cấu hình là `/Mo-ta-sp-DHY/` để hoạt động đúng trên GitHub Pages (project page).
+Lưu ý: `base` của Vite được cấu hình là `/Mo-ta-sp-DHY-2/` để hoạt động đúng trên GitHub Pages (project page).
 
 ## Deploy
 
@@ -48,7 +48,7 @@ Deploy bằng **GitHub Actions → GitHub Pages** (workflow `.github/workflows/d
 
 Sau khi deploy thành công:
 
-**https://kavie-cmyk.github.io/Mo-ta-sp-DHY/**
+**https://kavie-cmyk.github.io/Mo-ta-sp-DHY-2/**
 
 ## Ghi chú nội dung
 

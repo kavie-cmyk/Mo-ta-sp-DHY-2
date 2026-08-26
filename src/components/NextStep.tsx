@@ -1,24 +1,24 @@
 import { SectionShell } from './primitives/SectionShell'
-import { nextStepFlow } from '../content/copy'
-import { ArrowRight, ArrowDown } from 'lucide-react'
+import { nextStepFlow, pilotDimensions, site } from '../content/copy'
+import { ArrowRight, ArrowDown, GraduationCap, MonitorSmartphone, ShieldCheck, Workflow } from 'lucide-react'
 import './NextStep.css'
 
+const pilotIcons = [GraduationCap, MonitorSmartphone, ShieldCheck, Workflow]
+
 /**
- * P1 — Next-step CTA. Visualizes the 6-step path to a first case,
- * with a light (non-sales) call-to-action.
+ * P5 — Next-step CTA. Visualizes the 6-step path to a first case,
+ * a pilot evaluation framework (4 dimensions), and a light (non-sales)
+ * call-to-action. No dead link — the CTA states the concrete next step.
  */
 export function NextStep() {
   return (
     <SectionShell id="s08" tone="dark" labelledBy="s08-title">
       <div className="next">
-        <p className="next__eyebrow">Bước tiếp theo</p>
+        <p className="next__eyebrow">{site.nextStep.eyebrow}</p>
         <h2 id="s08-title" className="next__title">
-          Từ mô tả sản phẩm đến một ca học cụ thể
+          {site.nextStep.headline}
         </h2>
-        <p className="next__sub">
-          Chúng tôi sẵn sàng cùng Nhà trường chọn một môn học, xác định mục tiêu sinh viên cần
-          luyện và đồng xây dựng một ca mẫu để dùng thử.
-        </p>
+        <p className="next__sub">{site.nextStep.sub}</p>
 
         <ol className="next__flow">
           {nextStepFlow.map((step, i) => (
@@ -37,13 +37,32 @@ export function NextStep() {
           ))}
         </ol>
 
-        <div className="next__cta">
-          <a href="#s01" className="next__cta-btn">
-            Trao đổi về ca học đầu tiên
-          </a>
-          <p className="next__cta-note">
-            Vui lòng liên hệ qua đầu mối SAVA để sắp xếp buổi trao đổi với Nhà trường.
+        {/* Pilot evaluation dimensions (P5) */}
+        <div className="next__pilot">
+          <p className="next__pilot-eyebrow">Đề xuất tiêu chí cho một đợt dùng thử</p>
+          <div className="next__pilot-grid">
+            {pilotDimensions.map((dim, i) => {
+              const Icon = pilotIcons[i]
+              return (
+                <div key={dim.title} className="next__pilot-card">
+                  <span className="next__pilot-icon" aria-hidden="true">
+                    <Icon size={18} />
+                  </span>
+                  <h3 className="next__pilot-title">{dim.title}</h3>
+                  <p className="next__pilot-detail">{dim.detail}</p>
+                </div>
+              )
+            })}
+          </div>
+          <p className="next__pilot-note">
+            Đây là đề xuất để cùng Nhà trường thống nhất cách đánh giá một ca mẫu — không phải tiêu
+            chí đã được Nhà trường phê duyệt.
           </p>
+        </div>
+
+        <div className="next__cta">
+          <p className="next__cta-btn">{site.nextStep.cta}</p>
+          <p className="next__cta-note">{site.nextStep.note}</p>
         </div>
       </div>
     </SectionShell>

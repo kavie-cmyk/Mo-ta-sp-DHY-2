@@ -1,6 +1,7 @@
 import { SectionShell } from './primitives/SectionShell'
 import { SectionHeading } from './primitives/SectionHeading'
-import { ArrowRight, ArrowDown } from 'lucide-react'
+import { positioningLayers } from '../content/copy'
+import { ArrowRight, ArrowDown, Layers } from 'lucide-react'
 import './Problem.css'
 
 const conventional = ['Bài giảng', 'Câu hỏi', 'Đáp án']
@@ -59,6 +60,41 @@ export function Problem() {
         Studio bổ sung lớp luyện sử dụng kiến thức trong một tình huống lâm sàng có diễn tiến —
         song song với các hình thức học hiện có.
       </p>
+
+      {/* Complementary positioning: 3 layers — knowledge → reasoning → practice */}
+      <div className="problem__layers">
+        <div className="problem__layers-head">
+          <Layers size={16} aria-hidden="true" />
+          <span>Vị trí bổ sung của Studio trong chuỗi đào tạo</span>
+        </div>
+        <ol className="problem__layers-flow">
+          {positioningLayers.map((layer, i) => (
+            <li
+              key={layer.label}
+              className={`problem__layer ${layer.muted ? 'problem__layer--muted' : 'problem__layer--core'}`}
+            >
+              <span className="problem__layer-label" aria-hidden="true">
+                {layer.label}
+              </span>
+              <div className="problem__layer-body">
+                <h3 className="problem__layer-title">{layer.title}</h3>
+                <p className="problem__layer-desc">{layer.desc}</p>
+              </div>
+              {i < positioningLayers.length - 1 ? (
+                <>
+                  <ArrowRight className="problem__layer-arrow-h" aria-hidden="true" size={16} />
+                  <ArrowDown className="problem__layer-arrow-v" aria-hidden="true" size={16} />
+                </>
+              ) : null}
+            </li>
+          ))}
+        </ol>
+        <p className="problem__layers-note">
+          Studio nằm giữa hai lớp quen thuộc: không thay thế lớp học kiến thức, cũng không thay thế
+          thực hành lâm sàng — nó lấp khoảng luyện tập lập luận trước và trong khi sinh viên chạm
+          tình huống thật.
+        </p>
+      </div>
     </SectionShell>
   )
 }
