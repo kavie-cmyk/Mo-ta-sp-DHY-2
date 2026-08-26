@@ -26,7 +26,7 @@ export function HMU() {
         headingId="s07-title"
         eyebrow="Triển khai cùng Nhà trường"
         headline="Hai cách đặt sản phẩm vào hạ tầng đào tạo"
-        subheadline="Studio được thiết kế để vận hành theo hạ tầng hiện có của từng trường — không yêu cầu thay đổi hệ thống sẵn có."
+        subheadline="Studio được thiết kế để bổ sung vào hạ tầng đào tạo hiện có, thay vì yêu cầu Nhà trường thay thế hệ thống đang sử dụng."
       />
 
       <div className="hmu__scenarios">

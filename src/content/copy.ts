@@ -371,10 +371,9 @@ export const evidenceCards: EvidenceCard[] = [
     pmid: '35550085',
     source: 'BMC Medical Education',
     year: '2022',
-    claim:
-      'Công cụ bệnh nhân ảo hỗ trợ bổ sung hiệu quả cho giảng dạy tư duy lâm sàng',
+    claim: 'Bệnh nhân ảo có thể bổ sung cho việc luyện tư duy lâm sàng',
     detail:
-      'Tổng quan hệ thống 19 nghiên cứu: 11/19 báo cáo tác động tích cực; các thành phần như thu thập dữ kiện, ý tưởng chẩn đoán và quản lý bệnh nhân cải thiện thường xuyên hơn (72% phân tích) so với các thước đo chung.',
+      'Tổng quan hệ thống 19 nghiên cứu: 11 báo cáo tác động tích cực, 4 không có khác biệt có ý nghĩa, 4 kết quả trộn lẫn. Các thành phần như thu thập dữ kiện, ý tưởng chẩn đoán và quản lý bệnh nhân cải thiện thường xuyên hơn (72% phân tích) so với các thước đo chung.',
   },
   {
     pmid: '39485118',
@@ -457,7 +456,7 @@ export interface PilotDimension {
 export const pilotDimensions: PilotDimension[] = [
   {
     title: 'Giá trị học tập',
-    detail: 'Sinh viên có tiến bộ trong lập luận lâm sàng, hiểu ca bệnh và điều chỉnh giả thuyết không?',
+    detail: 'Sinh viên thực hiện vòng lập luận thế nào, gặp khó ở đâu và hành động học thay đổi ra sao sau phản hồi hoặc lần luyện lại?',
   },
   {
     title: 'Khả năng sử dụng',
@@ -472,3 +471,33 @@ export const pilotDimensions: PilotDimension[] = [
     detail: 'Kết nối với LMS, phân quyền, dữ liệu và nguồn lực vận hành có khả thi khi mở rộng không?',
   },
 ]
+
+/* ---------- MEP-WEB-P5.1: Verified reference (SAVA 3D demo) ---------- */
+
+export interface ReferenceCard {
+  label: string
+  title: string
+  body: string
+  boundary: string
+  cta: string
+  href: string
+  source?: string
+}
+
+/**
+ * SAVA HeartLab 3D — technical demo. Verified 2026-08-26:
+ * loads on stg-mobile.savameta.com, interactive 3D heart (rotate / zoom /
+ * explode), 4 lesson modules, WebGL canvas rendering. Used only as a
+ * technical-capability demonstration, never as a finished product or
+ * evidence of teaching effectiveness.
+ */
+export const savaDemoCard: ReferenceCard = {
+  label: 'Demo 3D của SAVA',
+  title: 'Trải nghiệm thử mô hình tim 3D',
+  body: 'Một demo kỹ thuật 3D y khoa do SAVA phát triển, cho phép người xem trực tiếp trải nghiệm cách nội dung giải phẫu có thể được trình bày trong không gian 3D.',
+  boundary:
+    'Demo minh họa năng lực kỹ thuật 3D của SAVA; không phải Clinical Reasoning Studio và không đại diện cho sản phẩm hoàn chỉnh được mô tả trên website.',
+  cta: 'Mở demo 3D',
+  href: 'https://stg-mobile.savameta.com/heartlab-3d-v1/index.html',
+  source: 'savameta.com · HeartLab 3D',
+}

@@ -4,6 +4,7 @@ import { CalloutNote } from './primitives/CalloutNote'
 import { aiRoles } from '../content/copy'
 import { MessageCircle, Lightbulb, PenSquare, ShieldCheck } from 'lucide-react'
 import { Modality } from './Modality'
+import { ExperienceReference } from './ExperienceReference'
 import { Comparison } from './Comparison'
 import './AIRoles.css'
 
@@ -62,8 +63,9 @@ export function AIRoles() {
         </CalloutNote>
       </div>
 
-      {/* 3D / imaging / VR-XR + comparison (sub-blocks of the AI & 3D block) */}
+      {/* 3D / imaging / VR-XR + verified reference + comparison */}
       <Modality />
+      <ExperienceReference />
       <Comparison />
     </SectionShell>
   )

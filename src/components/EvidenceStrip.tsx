@@ -15,7 +15,7 @@ export function EvidenceStrip() {
         <div className="evidence__head">
           <span className="evidence__badge">
             <BookOpenCheck size={16} aria-hidden="true" />
-            Nghiên cứu đã kiểm chứng
+            Bằng chứng từ nghiên cứu
           </span>
           <h2 id="s02b-title" className="evidence__title">
             Tại sao luyện tư duy lâm sàng cần một lớp thực hành riêng
